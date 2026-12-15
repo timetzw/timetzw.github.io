@@ -1,13 +1,12 @@
 ---
 ---
 
-# ---------------- Papers in Submission / Preprints ----------------
-@misc{tong2026spruce,
+# ---------------- Accepted Conference Papers ----------------
+@inproceedings{tong2026spruce,
   title        = {{SPRUCE}: Scalable Multiparty Private Set Union in Constant Rounds},
   author       = {Tong, Zhengwei and Eskandarian, Saba and Katz, Jonathan and Nayak, Kartik},
-  howpublished = {Cryptology {ePrint} Archive, Paper 2026/2188},
-  year         = {2026},
-  additional_info = {*Preprint*},
+  booktitle    = {36th USENIX Security Symposium (USENIX Security 2027)},
+  year         = {2027},
   abstract     = {Multiparty private set union (MPSU) enables a group of mutually distrusting parties, each holding a private set, to learn the union of their sets without revealing additional information. MPSU is a fundamental primitive with applications to privacy-preserving tasks such as cyber-risk assessment and private record matching. State-of-the-art MPSU protocols require parties to sequentially shuffle encrypted values in order to hide which party contributed which inputs to the final result. We introduce a new paradigm for semi-honest MPSU that eliminates the need for such shuffling. This allows the protocol to run in constant rounds regardless of how many parties are involved. The resulting protocol also benefits from improved parallelism, an information-theoretic online phase, and native support for unbalanced input sizes, a situation most prior works must handle by padding inputs to hide individual input sizes. We implement and evaluate our protocol across a range of party counts, input sizes, and network conditions. In the unbalanced setting, where parties hold unequal-sized inputs, our protocol significantly outperforms the state-of-the-art schemes PULSE (CCS '25) and DZBC25 (USENIX Security '25). In the balanced setting, it achieves an order-of-magnitude improvement over PULSE in most settings and outperforms DZBC25 in WAN deployments with 100ms latency.},
   html         = {https://eprint.iacr.org/2026/2188},
   pdf          = {https://eprint.iacr.org/2026/2188.pdf},
@@ -41,6 +40,7 @@
   preview={ppil.png}
 }
 
+# ---------------- Papers in Submission / Preprints ----------------
 @misc{liao2026diffusion,
   title={Diffusion-Based Data-Driven Assortment Optimization},
   author={Liao, Junyi and Jiang, Xiaohui and Tong, Zhengwei and Fang, Ethan X. and Tarokh, Vahid},

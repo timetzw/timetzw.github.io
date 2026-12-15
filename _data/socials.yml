@@ -12,7 +12,7 @@
 # cv_pdf: /assets/pdf/example_pdf.pdf # path to your CV PDF file
 # dblp_url: # your DBLP profile url
 # discord_id: # your discord id (18-digit unique numerical identifier)
-email: zhengwei.tong@duke.edu # your email address
+# email: # removed so no mailto: link is exposed to scrapers; address is shown as first.last@duke.edu on the About page
 # facebook_id: # your facebook id
 # flickr_id: # your flickr id
 # github_username: # your GitHub user name
@@ -49,7 +49,7 @@ scholar_userid: E6fSNGUAAAAJ # your Google Scholar ID
 # wikidata_id: # your wikidata id
 # wikipedia_id: # your wikipedia id (Case sensitive)
 # work_url: # work page URL
-x_username: Zhengwei_Tong# your X handle
+x_username: Zhengwei_Tong # your X handle
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
 # custom_social: # can be any name here other than the ones already defined above

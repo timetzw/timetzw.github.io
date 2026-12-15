@@ -1,4 +1,5 @@
 ---
+published: false # al-folio demo page; set to true once it has real content
 layout: page
 permalink: /repositories/
 title: repositories

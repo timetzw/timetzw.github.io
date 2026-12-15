@@ -42,4 +42,4 @@ My research interest lies at the intersection of applied cryptography, decentral
 
 My recent work spans privacy-preserving inclusion lists, reputation-based P2P systems, and AI safety benchmarking. Currently, I am expanding my focus to the economic security of DeFi, exploring how mechanism design influences the stability and efficiency of decentralized financial protocols.
 
-Feel free to reach out via [email](mailto:zhengwei.tong@duke.edu) for collaboration.
+Feel free to reach out for collaboration at `first.last@duke.edu`.

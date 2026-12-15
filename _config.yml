@@ -9,10 +9,11 @@ last_name: Tong
 contact_note: >
   
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal website of Zhengwei Tong.
+  Zhengwei Tong is a Computer Science PhD student at Duke University working on applied cryptography,
+  multiparty computation, and blockchain security.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-keywords: # add your own keywords or leave empty
+keywords: Zhengwei Tong, Duke University, applied cryptography, multiparty computation, blockchain, privacy
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⌘ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -61,9 +62,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://timetzw.github.io/assets/img/DukePhoto_crop.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -120,13 +121,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
+external_sources: [] # al-folio demo feeds removed
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -218,6 +213,11 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: ""
+      type: news
+    values:
+      sitemap: false # news items are shown inline; keep their thin standalone pages out of the sitemap
 
 sass:
   style: compressed
