@@ -74,7 +74,9 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          # ubuntu-latest (26.04+) only publishes the latest patch of each
+          # series. An exact pin such as 3.3.5 404s; 3.3 tracks that patch.
+          ruby-version: "3.3"
           bundler-cache: true
       - name: Setup Python 🐍
         uses: actions/setup-python@v5
