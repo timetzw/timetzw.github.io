@@ -16,29 +16,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/research/";
           },
-        },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-        
-          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
-          
-        },
-      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
-        
-          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "",
-        section: "Posts",
-        handler: () => {
-          
-            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-          
-        },
-      },{id: "news-i-ve-started-my-student-researcher-internship-at-solana-foundation",
+        },{id: "news-i-ve-started-my-student-researcher-internship-at-solana-foundation",
           title: 'I’ve started my Student Researcher internship at Solana Foundation.',
           description: "",
           section: "News",},{id: "news-we-presented-our-hackathon-project-persisting-private-bittorrent-trackers-with-tees-at-the-ic3-blockchain-summer-camp-2025-with-françois-xavier-wicht-aviv-yaish-hang-yin-and-andrew-miller",
@@ -74,14 +52,10 @@ ninja.data = [{
           section: "News",},{id: "news-i-gave-a-talk-an-overview-of-privacy-in-blockchain-systems-at-snz-holding",
           title: 'I gave a talk, An Overview of Privacy in Blockchain Systems, at SNZ...',
           description: "",
+          section: "News",},{id: "news-our-paper-spruce-scalable-multiparty-private-set-union-in-constant-rounds-has-been-accepted-at-usenix-security-2027",
+          title: 'Our paper SPRUCE: Scalable Multiparty Private Set Union in Constant Rounds has been...',
+          description: "",
           section: "News",},{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%7A%68%65%6E%67%77%65%69.%74%6F%6E%67@%64%75%6B%65.%65%64%75", "_blank");
-        },
-      },{
         id: 'social-linkedin',
         title: 'LinkedIn',
         section: 'Socials',
@@ -107,7 +81,7 @@ ninja.data = [{
         title: 'X',
         section: 'Socials',
         handler: () => {
-          window.open("https://twitter.com/Zhengwei_Tong# your X handle", "_blank");
+          window.open("https://twitter.com/Zhengwei_Tong", "_blank");
         },
       },{
       id: 'light-theme',
