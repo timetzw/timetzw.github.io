@@ -4,10 +4,10 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Zhengwei
-middle_name: 
+middle_name:
 last_name: Tong
 contact_note: >
-  
+
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Zhengwei Tong is a Computer Science PhD student at Duke University working on applied cryptography,
   multiparty computation, and blockchain security.
@@ -260,8 +260,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Tong]  # Update with your last name
-  first_name: [Zhengwei]  # Update with your first name and initials
+  last_name: [Tong] # Update with your last name
+  first_name: [Zhengwei] # Update with your first name and initials
 
   style: apa
   locale: en
