@@ -23,7 +23,7 @@ ninja.data = [{
           title: 'We presented our hackathon project Persisting Private BitTorrent Trackers with TEEs at the...',
           description: "",
           section: "News",},{id: "news-i-will-be-presenting-privacy-preserving-inclusion-lists-at-taps-at-ncsu",
-          title: 'I will be presenting Privacy-Preserving Inclusion Lists  at TAPS at NCSU.',
+          title: 'I will be presenting Privacy-Preserving Inclusion Lists at TAPS at NCSU.',
           description: "",
           section: "News",},{id: "news-our-paper-persistent-bittorrent-trackers-has-been-accepted-at-ieee-euro-s-amp-amp-p-2026",
           title: 'Our paper Persistent BitTorrent Trackers has been accepted at IEEE Euro S&amp;amp;amp;P 2026....',
